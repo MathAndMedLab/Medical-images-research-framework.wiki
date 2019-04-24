@@ -1,2 +1,2 @@
-Welcome to the Medical-images-research-framework wiki!
+Welcome to the Medical Images Research Framework wiki!
 
